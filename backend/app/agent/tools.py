@@ -11,6 +11,15 @@ from ..services.cad_builder import build_cad
 from ..services.qa_repair import run_qa_loop
 from ..core.storage import JobStorage
 
+import io
+import contextlib
+import traceback
+import matplotlib
+matplotlib.use('Agg')
+import matplotlib.pyplot as plt
+from ezdxf.addons.drawing import RenderContext, Frontend
+from ezdxf.addons.drawing.matplotlib import MatplotlibBackend
+
 
 # Tool definitions for Groq tool calling
 TOOL_DEFINITIONS = [
@@ -112,18 +121,34 @@ TOOL_DEFINITIONS = [
             }
         }
     },
+    },
     {
         "type": "function",
         "function": {
-            "name": "finalize_conversion",
-            "description": "Finalize job, export DXF and report.",
+            "name": "execute_python",
+            "description": "Execute Python code for CAD generation or testing. Returns stdout, stderr and any saved files.",
             "parameters": {
                 "type": "object",
                 "properties": {
-                    "success": {"type": "boolean"},
-                    "notes": {"type": "string"}
+                    "code": {"type": "string"},
+                    "reason": {"type": "string"}
                 },
-                "required": ["success"]
+                "required": ["code", "reason"]
+            }
+        }
+    },
+    {
+        "type": "function",
+        "function": {
+            "name": "render_dxf",
+            "description": "Render a DXF file to an image (PNG) for visual verification.",
+            "parameters": {
+                "type": "object",
+                "properties": {
+                    "dxf_path": {"type": "string"},
+                    "output_image_path": {"type": "string"}
+                },
+                "required": ["dxf_path", "output_image_path"]
             }
         }
     }
@@ -156,6 +181,8 @@ class ToolExecutor:
             "build_dxf_export": self._build_dxf_export,
             "validate_and_repair": self._validate_and_repair,
             "finalize_conversion": self._finalize_conversion,
+            "execute_python": self._execute_python,
+            "render_dxf": self._render_dxf,
         }
         
         handler = handlers.get(tool_name)
@@ -313,3 +340,83 @@ class ToolExecutor:
             "status": "completed" if success else "needs_review",
             "report": report.model_dump(),
         }
+
+    def _execute_python(self, args: dict) -> dict:
+        """Execute arbitrary Python code in a controlled environment."""
+        code = args.get("code", "")
+        
+        # Capture stdout and stderr
+        stdout = io.StringIO()
+        stderr = io.StringIO()
+        
+        # Environment for execution
+        # We allow ezdxf and other standard libraries
+        exec_globals = {
+            "ezdxf": ezdxf,
+            "self": self,
+            "storage": self.storage,
+            "Path": Path,
+        }
+        
+        try:
+            with contextlib.redirect_stdout(stdout), contextlib.redirect_stderr(stderr):
+                exec(code, exec_globals)
+            
+            return {
+                "status": "success",
+                "stdout": stdout.getvalue(),
+                "stderr": stderr.getvalue(),
+            }
+        except Exception as e:
+            return {
+                "status": "error",
+                "error": str(e),
+                "traceback": traceback.format_exc(),
+                "stdout": stdout.getvalue(),
+                "stderr": stderr.getvalue(),
+            }
+
+    def _render_dxf(self, args: dict) -> dict:
+        """Render a DXF file to a PNG image."""
+        import ezdxf
+        from ezdxf.addons.drawing import RenderContext, Frontend
+        from ezdxf.addons.drawing.matplotlib import MatplotlibBackend
+        import matplotlib.pyplot as plt
+        
+        dxf_path = args.get("dxf_path")
+        output_image_path = args.get("output_image_path")
+        
+        if not dxf_path:
+            # Default to output.dxf in storage if not specified (Engineer's default)
+            dxf_path = self.storage.base_dir / "output.dxf"
+        else:
+            dxf_path = Path(dxf_path)
+            
+        if not output_image_path:
+            output_image_path = self.storage.base_dir / "dxf_preview.png"
+        else:
+            output_image_path = Path(output_image_path)
+            
+        if not dxf_path.exists():
+            return {"error": f"DXF file not found at {dxf_path}"}
+            
+        try:
+            doc = ezdxf.readfile(str(dxf_path))
+            msp = doc.modelspace()
+            
+            # Setup rendering
+            fig = plt.figure()
+            ax = fig.add_axes([0, 0, 1, 1])
+            ctx = RenderContext(doc)
+            out = MatplotlibBackend(ax)
+            Frontend(ctx, out).draw_layout(msp, finalize=True)
+            
+            fig.savefig(str(output_image_path), dpi=300)
+            plt.close(fig)
+            
+            return {
+                "status": "success",
+                "render_path": str(output_image_path)
+            }
+        except Exception as e:
+            return {"error": f"Rendering failed: {str(e)}", "traceback": traceback.format_exc()}

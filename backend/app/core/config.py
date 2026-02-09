@@ -37,6 +37,17 @@ class Settings(BaseSettings):
     groq_api_key: Optional[str] = None
     groq_model: str = "llama-3.3-70b-versatile"
     
+    # OpenAI
+    openai_api_key: Optional[str] = None
+    openai_model: str = "gpt-4o"
+    
+    # Anthropic
+    anthropic_api_key: Optional[str] = None
+    anthropic_model: str = "claude-3-5-sonnet-20240620"
+    
+    # Workflow
+    use_multi_agent: bool = True
+    
     # Processing
     max_qa_iterations: int = 3
     gap_tolerance_px: float = 5.0

@@ -10,6 +10,7 @@ from ..core.storage import JobStorage
 from ..models.job import JobMetadata, JobStatus, PipelineStep
 from .tools import TOOL_DEFINITIONS, ToolExecutor
 from .prompts import SYSTEM_PROMPT, PLANNING_PROMPT
+from .multi_agent_runner import MultiAgentRunner
 
 
 class AgentRunner:
@@ -26,6 +27,14 @@ class AgentRunner:
     
     def run(self) -> JobMetadata:
         """Run the full pipeline using the AI agent."""
+        # Check if Multi-Agent workflow is enabled (Groq required)
+        if settings.use_multi_agent and settings.groq_api_key:
+            try:
+                multi_agent = MultiAgentRunner(self.job_id, self.storage, self.metadata)
+                return multi_agent.run()
+            except Exception as e:
+                self.metadata.add_log("orchestrator", f"Multi-agent workflow failed, falling back: {e}")
+        
         # Check if Groq is configured
         if not settings.groq_api_key:
             # Fall back to deterministic pipeline
