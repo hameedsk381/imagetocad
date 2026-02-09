@@ -1,0 +1,175 @@
+{
+  "walls": [],
+  "doors": [
+    {
+      "id": "door_3a4a69ba",
+      "bbox": [
+        113.0,
+        583.0,
+        159.0,
+        609.0
+      ],
+      "swing": null,
+      "width": 26.0,
+      "confidence": 0.7,
+      "connected_wall_id": null,
+      "layer": "A-DOOR"
+    },
+    {
+      "id": "door_9778ecd1",
+      "bbox": [
+        100.0,
+        528.0,
+        174.0,
+        666.0
+      ],
+      "swing": null,
+      "width": 74.0,
+      "confidence": 0.7,
+      "connected_wall_id": null,
+      "layer": "A-DOOR"
+    },
+    {
+      "id": "door_d63c99d5",
+      "bbox": [
+        103.0,
+        520.0,
+        132.0,
+        547.0
+      ],
+      "swing": null,
+      "width": 27.0,
+      "confidence": 0.7,
+      "connected_wall_id": null,
+      "layer": "A-DOOR"
+    },
+    {
+      "id": "door_e6b50daf",
+      "bbox": [
+        793.0,
+        398.0,
+        826.0,
+        417.0
+      ],
+      "swing": null,
+      "width": 19.0,
+      "confidence": 0.7,
+      "connected_wall_id": null,
+      "layer": "A-DOOR"
+    }
+  ],
+  "windows": [
+    {
+      "id": "window_c6a975e9",
+      "bbox": [
+        104.0,
+        673.0,
+        157.0,
+        681.0
+      ],
+      "width": 8.0,
+      "confidence": 0.65,
+      "connected_wall_id": null,
+      "layer": "A-WINDOW"
+    },
+    {
+      "id": "window_5a9a263d",
+      "bbox": [
+        21.0,
+        513.0,
+        42.0,
+        521.0
+      ],
+      "width": 8.0,
+      "confidence": 0.65,
+      "connected_wall_id": null,
+      "layer": "A-WINDOW"
+    },
+    {
+      "id": "window_17cfee92",
+      "bbox": [
+        768.0,
+        247.0,
+        903.0,
+        250.0
+      ],
+      "width": 3.0,
+      "confidence": 0.65,
+      "connected_wall_id": null,
+      "layer": "A-WINDOW"
+    },
+    {
+      "id": "window_3640c671",
+      "bbox": [
+        894.0,
+        107.0,
+        901.0,
+        135.0
+      ],
+      "width": 7.0,
+      "confidence": 0.65,
+      "connected_wall_id": null,
+      "layer": "A-WINDOW"
+    },
+    {
+      "id": "window_7ba8c02f",
+      "bbox": [
+        915.0,
+        84.0,
+        954.0,
+        91.0
+      ],
+      "width": 7.0,
+      "confidence": 0.65,
+      "connected_wall_id": null,
+      "layer": "A-WINDOW"
+    },
+    {
+      "id": "window_913fff0b",
+      "bbox": [
+        893.0,
+        42.0,
+        900.0,
+        70.0
+      ],
+      "width": 7.0,
+      "confidence": 0.65,
+      "connected_wall_id": null,
+      "layer": "A-WINDOW"
+    }
+  ],
+  "texts": [],
+  "dimensions": [],
+  "stairs": [
+    {
+      "id": "stair_704f30e5",
+      "bbox": [
+        278.0,
+        523.0,
+        329.0,
+        558.0
+      ],
+      "direction": null,
+      "step_count": 4,
+      "confidence": 0.5,
+      "layer": "A-STAIR"
+    },
+    {
+      "id": "stair_cb669f61",
+      "bbox": [
+        278.0,
+        566.0,
+        326.0,
+        591.0
+      ],
+      "direction": null,
+      "step_count": 3,
+      "confidence": 0.5,
+      "layer": "A-STAIR"
+    }
+  ],
+  "image_width": 989,
+  "image_height": 1024,
+  "extraction_method": "segmentation_v2",
+  "overall_confidence": 0.67
+}

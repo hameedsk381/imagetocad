@@ -1,0 +1,1916 @@
+{
+  "job_id": "18210df3-964c-4ffb-b48a-dc139fcde359",
+  "filename": "uploaded_image.jpg",
+  "file_size_bytes": 105940,
+  "input_type": "raster_image",
+  "status": "completed",
+  "created_at": "2026-01-23 18:11:07.117587",
+  "updated_at": "2026-01-23T18:53:04.257429",
+  "completed_at": "2026-01-23 18:53:04.256964",
+  "current_step": "finalize_conversion",
+  "steps": [
+    {
+      "name": "preprocess_image",
+      "status": "completed",
+      "started_at": "2026-01-23 18:21:26.236106",
+      "completed_at": "2026-01-23 18:21:26.930193",
+      "duration_seconds": 0.694087,
+      "logs": [
+        "[18:21:26] Starting accuracy-first preprocessing pipeline...",
+        "[18:21:26] Converted to grayscale (8-bit)",
+        "[18:21:26] Applied median denoising",
+        "[18:21:26] Geometric deskewing completed",
+        "[18:21:26] Applied adaptive Gaussian thresholding",
+        "[18:21:26] Removed peripheral whitespace",
+        "[18:21:26] Saved preprocessed image to storage\\uploads\\18210df3-964c-4ffb-b48a-dc139fcde359\\artifacts\\preprocessed.png",
+        "[18:21:26] Starting accuracy-first preprocessing pipeline...",
+        "[18:21:26] Converted to grayscale (8-bit)",
+        "[18:21:26] Applied median denoising",
+        "[18:21:26] Geometric deskewing completed",
+        "[18:21:26] Applied adaptive Gaussian thresholding",
+        "[18:21:26] Removed peripheral whitespace",
+        "[18:21:26] Saved preprocessed image to storage\\uploads\\18210df3-964c-4ffb-b48a-dc139fcde359\\artifacts\\preprocessed.png"
+      ],
+      "error": null,
+      "result": {
+        "input_type": "raster_image",
+        "original_size": [
+          1024,
+          989
+        ],
+        "processed_size": [
+          1024,
+          989
+        ],
+        "preview_size": [
+          989,
+          1024
+        ],
+        "logs": [
+          "Starting accuracy-first preprocessing pipeline...",
+          "Converted to grayscale (8-bit)",
+          "Applied median denoising",
+          "Geometric deskewing completed",
+          "Applied adaptive Gaussian thresholding",
+          "Removed peripheral whitespace",
+          "Saved preprocessed image to storage\\uploads\\18210df3-964c-4ffb-b48a-dc139fcde359\\artifacts\\preprocessed.png"
+        ]
+      }
+    },
+    {
+      "name": "preprocess_image",
+      "status": "running",
+      "started_at": "2026-01-23 18:21:26.758578",
+      "completed_at": null,
+      "duration_seconds": null,
+      "logs": [],
+      "error": null,
+      "result": null
+    },
+    {
+      "name": "detect_features",
+      "status": "completed",
+      "started_at": "2026-01-23 18:21:26.936876",
+      "completed_at": "2026-01-23 18:21:27.110050",
+      "duration_seconds": 0.173174,
+      "logs": [],
+      "error": null,
+      "result": {
+        "status": "success",
+        "object_counts": {
+          "walls": 0,
+          "doors": 4,
+          "windows": 6,
+          "texts": 0,
+          "dimensions": 0,
+          "stairs": 2
+        },
+        "wall_mask_path": "storage\\uploads\\18210df3-964c-4ffb-b48a-dc139fcde359\\artifacts\\walls_mask.png"
+      }
+    },
+    {
+      "name": "run_ocr_extraction",
+      "status": "completed",
+      "started_at": "2026-01-23 18:21:27.116722",
+      "completed_at": "2026-01-23 18:21:27.126961",
+      "duration_seconds": 0.010239,
+      "logs": [],
+      "error": null,
+      "result": {
+        "status": "success",
+        "detected_labels": [],
+        "detected_dimensions": []
+      }
+    },
+    {
+      "name": "vectorize_geometry",
+      "status": "completed",
+      "started_at": "2026-01-23 18:21:27.133263",
+      "completed_at": "2026-01-23 18:21:28.803648",
+      "duration_seconds": 1.670385,
+      "logs": [
+        "[18:21:28] Starting accuracy-first vectorization cycle...",
+        "[18:21:28] Extracting walls from neural segmentation mask...",
+        "[18:21:28] Vectorization finalized: 91 clean wall polylines created"
+      ],
+      "error": null,
+      "result": {
+        "geometry": {
+          "walls": [
+            {
+              "id": "wall_319579b8",
+              "polyline": [
+                [
+                  0.0,
+                  1023.0
+                ],
+                [
+                  0.0,
+                  23.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_7b855e45",
+              "polyline": [
+                [
+                  336.0,
+                  978.0
+                ],
+                [
+                  914.0,
+                  978.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_71c06989",
+              "polyline": [
+                [
+                  103.0,
+                  981.0
+                ],
+                [
+                  307.25,
+                  980.25
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_ed9bd555",
+              "polyline": [
+                [
+                  910.0,
+                  981.5
+                ],
+                [
+                  910.0,
+                  346.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_99d6fa53",
+              "polyline": [
+                [
+                  988.0,
+                  1023.0
+                ],
+                [
+                  988.0,
+                  24.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_00b8ae99",
+              "polyline": [
+                [
+                  103.5,
+                  664.0
+                ],
+                [
+                  102.5,
+                  526.5
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_8f50b10e",
+              "polyline": [
+                [
+                  317.0,
+                  980.0
+                ],
+                [
+                  847.0,
+                  980.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_969ee52d",
+              "polyline": [
+                [
+                  106.0,
+                  518.5
+                ],
+                [
+                  105.5,
+                  283.5
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_0be43bc1",
+              "polyline": [
+                [
+                  596.0,
+                  194.0
+                ],
+                [
+                  644.5,
+                  191.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_50034450",
+              "polyline": [
+                [
+                  106.0,
+                  838.0
+                ],
+                [
+                  103.5,
+                  758.5
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_6058355d",
+              "polyline": [
+                [
+                  267.5,
+                  192.0
+                ],
+                [
+                  325.0,
+                  192.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_a986bb88",
+              "polyline": [
+                [
+                  848.0,
+                  193.0
+                ],
+                [
+                  913.5,
+                  193.25
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_baf4f086",
+              "polyline": [
+                [
+                  182.0,
+                  191.0
+                ],
+                [
+                  252.0,
+                  191.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_17d5a8f1",
+              "polyline": [
+                [
+                  103.75,
+                  191.5
+                ],
+                [
+                  158.5,
+                  192.5
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_b5162627",
+              "polyline": [
+                [
+                  599.0,
+                  518.0
+                ],
+                [
+                  908.0,
+                  518.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_ac1f7730",
+              "polyline": [
+                [
+                  912.25,
+                  307.5
+                ],
+                [
+                  908.0,
+                  190.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_76e875a7",
+              "polyline": [
+                [
+                  102.0,
+                  706.5
+                ],
+                [
+                  431.5,
+                  712.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_8277b788",
+              "polyline": [
+                [
+                  584.0,
+                  454.0
+                ],
+                [
+                  583.75,
+                  191.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_bde48aa1",
+              "polyline": [
+                [
+                  275.75,
+                  471.0
+                ],
+                [
+                  431.5,
+                  471.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_b335bc3b",
+              "polyline": [
+                [
+                  268.0,
+                  635.0
+                ],
+                [
+                  275.0,
+                  471.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_acbc6ffa",
+              "polyline": [
+                [
+                  530.5,
+                  190.5
+                ],
+                [
+                  583.75,
+                  191.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_edc118df",
+              "polyline": [
+                [
+                  129.0,
+                  465.0
+                ],
+                [
+                  262.5,
+                  465.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_58761630",
+              "polyline": [
+                [
+                  369.0,
+                  191.0
+                ],
+                [
+                  415.5,
+                  191.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_b285f8c9",
+              "polyline": [
+                [
+                  325.0,
+                  526.5
+                ],
+                [
+                  424.0,
+                  524.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_eaaa5884",
+              "polyline": [
+                [
+                  276.5,
+                  634.5
+                ],
+                [
+                  275.75,
+                  471.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_c34771da",
+              "polyline": [
+                [
+                  760.0,
+                  191.0
+                ],
+                [
+                  812.0,
+                  195.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_8867651a",
+              "polyline": [
+                [
+                  103.0,
+                  465.0
+                ],
+                [
+                  245.0,
+                  465.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_c6c09279",
+              "polyline": [
+                [
+                  835.0,
+                  194.5
+                ],
+                [
+                  864.0,
+                  194.5
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_6114c3c8",
+              "polyline": [
+                [
+                  911.0,
+                  331.5
+                ],
+                [
+                  909.0,
+                  217.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_11be7283",
+              "polyline": [
+                [
+                  103.0,
+                  883.25
+                ],
+                [
+                  102.0,
+                  962.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_38c87646",
+              "polyline": [
+                [
+                  102.0,
+                  240.0
+                ],
+                [
+                  103.5,
+                  191.5
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_b89e5f10",
+              "polyline": [
+                [
+                  278.0,
+                  650.0
+                ],
+                [
+                  416.0,
+                  643.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_2a0008e1",
+              "polyline": [
+                [
+                  691.5,
+                  190.5
+                ],
+                [
+                  711.0,
+                  190.5
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_8eb8a121",
+              "polyline": [
+                [
+                  106.0,
+                  518.5
+                ],
+                [
+                  161.5,
+                  519.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_42728d76",
+              "polyline": [
+                [
+                  690.75,
+                  190.75
+                ],
+                [
+                  748.5,
+                  193.5
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_49a087ab",
+              "polyline": [
+                [
+                  103.75,
+                  191.5
+                ],
+                [
+                  252.0,
+                  191.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_45d26286",
+              "polyline": [
+                [
+                  251.0,
+                  521.0
+                ],
+                [
+                  279.0,
+                  521.25
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_7323735e",
+              "polyline": [
+                [
+                  835.0,
+                  194.5
+                ],
+                [
+                  913.5,
+                  193.25
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_8c22fb36",
+              "polyline": [
+                [
+                  103.0,
+                  981.0
+                ],
+                [
+                  103.0,
+                  883.25
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_2ed38d8d",
+              "polyline": [
+                [
+                  432.0,
+                  192.5
+                ],
+                [
+                  485.5,
+                  192.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_b4fabf31",
+              "polyline": [
+                [
+                  324.5,
+                  596.5
+                ],
+                [
+                  424.0,
+                  592.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_eb638083",
+              "polyline": [
+                [
+                  867.0,
+                  90.0
+                ],
+                [
+                  900.0,
+                  86.25
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_92b46f48",
+              "polyline": [
+                [
+                  174.0,
+                  471.0
+                ],
+                [
+                  196.0,
+                  471.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_9556d9aa",
+              "polyline": [
+                [
+                  324.5,
+                  596.5
+                ],
+                [
+                  325.0,
+                  526.5
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_35b7141a",
+              "polyline": [
+                [
+                  643.0,
+                  413.0
+                ],
+                [
+                  673.5,
+                  406.75
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_9a72c37c",
+              "polyline": [
+                [
+                  27.0,
+                  528.0
+                ],
+                [
+                  60.0,
+                  528.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_11ef49f1",
+              "polyline": [
+                [
+                  320.0,
+                  473.0
+                ],
+                [
+                  365.5,
+                  472.75
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_dee61333",
+              "polyline": [
+                [
+                  104.5,
+                  477.0
+                ],
+                [
+                  163.0,
+                  476.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_969c5cd5",
+              "polyline": [
+                [
+                  884.0,
+                  74.5
+                ],
+                [
+                  889.0,
+                  103.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_0fefd1cc",
+              "polyline": [
+                [
+                  103.0,
+                  565.0
+                ],
+                [
+                  161.5,
+                  564.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_ec3155ab",
+              "polyline": [
+                [
+                  158.5,
+                  192.5
+                ],
+                [
+                  201.0,
+                  192.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_faad11bc",
+              "polyline": [
+                [
+                  346.5,
+                  646.0
+                ],
+                [
+                  387.0,
+                  646.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_6af8d08f",
+              "polyline": [
+                [
+                  581.0,
+                  971.0
+                ],
+                [
+                  577.5,
+                  916.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_adcc0da6",
+              "polyline": [
+                [
+                  324.0,
+                  589.5
+                ],
+                [
+                  359.0,
+                  598.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_c281f265",
+              "polyline": [
+                [
+                  424.0,
+                  975.0
+                ],
+                [
+                  430.0,
+                  931.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_249393f6",
+              "polyline": [
+                [
+                  252.0,
+                  592.0
+                ],
+                [
+                  252.0,
+                  572.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_db6d52e5",
+              "polyline": [
+                [
+                  909.0,
+                  293.0
+                ],
+                [
+                  911.0,
+                  331.5
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_dda86cc2",
+              "polyline": [
+                [
+                  638.0,
+                  407.5
+                ],
+                [
+                  673.5,
+                  406.75
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_0d43abfa",
+              "polyline": [
+                [
+                  251.0,
+                  547.0
+                ],
+                [
+                  275.0,
+                  547.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_8549d5b1",
+              "polyline": [
+                [
+                  101.0,
+                  534.5
+                ],
+                [
+                  124.0,
+                  534.5
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_a9cc9086",
+              "polyline": [
+                [
+                  884.0,
+                  74.5
+                ],
+                [
+                  909.0,
+                  102.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_c66734e8",
+              "polyline": [
+                [
+                  169.0,
+                  467.0
+                ],
+                [
+                  214.0,
+                  467.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_bcb8c6db",
+              "polyline": [
+                [
+                  132.0,
+                  566.0
+                ],
+                [
+                  161.5,
+                  564.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_58e544a3",
+              "polyline": [
+                [
+                  279.0,
+                  557.0
+                ],
+                [
+                  279.0,
+                  521.25
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_e9b6d765",
+              "polyline": [
+                [
+                  139.0,
+                  977.0
+                ],
+                [
+                  184.5,
+                  978.5
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_a4f72e78",
+              "polyline": [
+                [
+                  126.0,
+                  691.0
+                ],
+                [
+                  126.0,
+                  711.5
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_841912c2",
+              "polyline": [
+                [
+                  103.0,
+                  398.0
+                ],
+                [
+                  103.25,
+                  351.5
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_c9dcbd12",
+              "polyline": [
+                [
+                  49.0,
+                  527.0
+                ],
+                [
+                  69.0,
+                  530.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_55e4661f",
+              "polyline": [
+                [
+                  148.0,
+                  691.0
+                ],
+                [
+                  152.0,
+                  709.5
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_b62bda8c",
+              "polyline": [
+                [
+                  103.25,
+                  417.0
+                ],
+                [
+                  103.5,
+                  440.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_bbc68ebc",
+              "polyline": [
+                [
+                  152.0,
+                  709.5
+                ],
+                [
+                  363.0,
+                  711.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_68c450c9",
+              "polyline": [
+                [
+                  326.5,
+                  559.0
+                ],
+                [
+                  330.0,
+                  597.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_57fe2a90",
+              "polyline": [
+                [
+                  899.0,
+                  88.0
+                ],
+                [
+                  908.0,
+                  73.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_63592911",
+              "polyline": [
+                [
+                  322.0,
+                  646.0
+                ],
+                [
+                  346.5,
+                  646.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_030f053f",
+              "polyline": [
+                [
+                  221.0,
+                  471.0
+                ],
+                [
+                  255.0,
+                  464.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_2f2020ad",
+              "polyline": [
+                [
+                  184.5,
+                  978.5
+                ],
+                [
+                  256.0,
+                  980.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_2424358b",
+              "polyline": [
+                [
+                  103.0,
+                  314.0
+                ],
+                [
+                  103.25,
+                  351.5
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_fed55a12",
+              "polyline": [
+                [
+                  879.0,
+                  85.5
+                ],
+                [
+                  911.0,
+                  81.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_6c9ef647",
+              "polyline": [
+                [
+                  909.0,
+                  281.0
+                ],
+                [
+                  912.25,
+                  307.5
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_2de23afd",
+              "polyline": [
+                [
+                  231.0,
+                  468.0
+                ],
+                [
+                  262.5,
+                  465.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_273c939a",
+              "polyline": [
+                [
+                  103.0,
+                  475.0
+                ],
+                [
+                  109.0,
+                  502.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_ddf3b22b",
+              "polyline": [
+                [
+                  101.0,
+                  534.5
+                ],
+                [
+                  133.0,
+                  539.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_56420ba6",
+              "polyline": [
+                [
+                  281.0,
+                  977.0
+                ],
+                [
+                  307.25,
+                  980.25
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_019258c7",
+              "polyline": [
+                [
+                  103.0,
+                  388.0
+                ],
+                [
+                  103.25,
+                  417.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_e068df98",
+              "polyline": [
+                [
+                  103.0,
+                  487.0
+                ],
+                [
+                  106.0,
+                  507.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_0e58b9fb",
+              "polyline": [
+                [
+                  691.5,
+                  190.5
+                ],
+                [
+                  722.5,
+                  193.5
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_82909d80",
+              "polyline": [
+                [
+                  107.0,
+                  590.0
+                ],
+                [
+                  107.0,
+                  559.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_8f54eedc",
+              "polyline": [
+                [
+                  365.5,
+                  472.75
+                ],
+                [
+                  398.0,
+                  472.5
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_af96b0c1",
+              "polyline": [
+                [
+                  194.0,
+                  705.0
+                ],
+                [
+                  224.0,
+                  705.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_16e67295",
+              "polyline": [
+                [
+                  879.0,
+                  85.5
+                ],
+                [
+                  900.0,
+                  86.25
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            },
+            {
+              "id": "wall_7dd132e7",
+              "polyline": [
+                [
+                  106.0,
+                  447.0
+                ],
+                [
+                  104.5,
+                  477.0
+                ]
+              ],
+              "thickness": null,
+              "confidence": 0.9,
+              "layer": "A-WALL"
+            }
+          ],
+          "doors": [
+            {
+              "id": "door_3a4a69ba",
+              "bbox": [
+                113.0,
+                583.0,
+                159.0,
+                609.0
+              ],
+              "swing": null,
+              "width": 26.0,
+              "confidence": 0.7,
+              "connected_wall_id": null,
+              "layer": "A-DOOR"
+            },
+            {
+              "id": "door_9778ecd1",
+              "bbox": [
+                100.0,
+                528.0,
+                174.0,
+                666.0
+              ],
+              "swing": null,
+              "width": 74.0,
+              "confidence": 0.7,
+              "connected_wall_id": null,
+              "layer": "A-DOOR"
+            },
+            {
+              "id": "door_d63c99d5",
+              "bbox": [
+                103.0,
+                520.0,
+                132.0,
+                547.0
+              ],
+              "swing": null,
+              "width": 27.0,
+              "confidence": 0.7,
+              "connected_wall_id": null,
+              "layer": "A-DOOR"
+            },
+            {
+              "id": "door_e6b50daf",
+              "bbox": [
+                793.0,
+                398.0,
+                826.0,
+                417.0
+              ],
+              "swing": null,
+              "width": 19.0,
+              "confidence": 0.7,
+              "connected_wall_id": null,
+              "layer": "A-DOOR"
+            }
+          ],
+          "windows": [
+            {
+              "id": "window_c6a975e9",
+              "bbox": [
+                104.0,
+                673.0,
+                157.0,
+                681.0
+              ],
+              "width": 8.0,
+              "confidence": 0.65,
+              "connected_wall_id": null,
+              "layer": "A-WINDOW"
+            },
+            {
+              "id": "window_5a9a263d",
+              "bbox": [
+                21.0,
+                513.0,
+                42.0,
+                521.0
+              ],
+              "width": 8.0,
+              "confidence": 0.65,
+              "connected_wall_id": null,
+              "layer": "A-WINDOW"
+            },
+            {
+              "id": "window_17cfee92",
+              "bbox": [
+                768.0,
+                247.0,
+                903.0,
+                250.0
+              ],
+              "width": 3.0,
+              "confidence": 0.65,
+              "connected_wall_id": null,
+              "layer": "A-WINDOW"
+            },
+            {
+              "id": "window_3640c671",
+              "bbox": [
+                894.0,
+                107.0,
+                901.0,
+                135.0
+              ],
+              "width": 7.0,
+              "confidence": 0.65,
+              "connected_wall_id": null,
+              "layer": "A-WINDOW"
+            },
+            {
+              "id": "window_7ba8c02f",
+              "bbox": [
+                915.0,
+                84.0,
+                954.0,
+                91.0
+              ],
+              "width": 7.0,
+              "confidence": 0.65,
+              "connected_wall_id": null,
+              "layer": "A-WINDOW"
+            },
+            {
+              "id": "window_913fff0b",
+              "bbox": [
+                893.0,
+                42.0,
+                900.0,
+                70.0
+              ],
+              "width": 7.0,
+              "confidence": 0.65,
+              "connected_wall_id": null,
+              "layer": "A-WINDOW"
+            }
+          ],
+          "texts": [],
+          "dimensions": [],
+          "stairs": [
+            {
+              "id": "stair_704f30e5",
+              "bbox": [
+                278.0,
+                523.0,
+                329.0,
+                558.0
+              ],
+              "direction": null,
+              "step_count": 4,
+              "confidence": 0.5,
+              "layer": "A-STAIR"
+            },
+            {
+              "id": "stair_cb669f61",
+              "bbox": [
+                278.0,
+                566.0,
+                326.0,
+                591.0
+              ],
+              "direction": null,
+              "step_count": 3,
+              "confidence": 0.5,
+              "layer": "A-STAIR"
+            }
+          ],
+          "scale_factor": 1.0,
+          "unit": "feet",
+          "segments_merged": 96,
+          "gaps_closed": 161,
+          "duplicates_removed": 75,
+          "tiny_segments_removed": 0,
+          "endpoints_snapped": 167
+        },
+        "stats": {
+          "segments_merged": 96,
+          "gaps_closed": 161,
+          "duplicates_removed": 75,
+          "tiny_segments_removed": 0,
+          "endpoints_snapped": 167
+        },
+        "logs": [
+          "Starting accuracy-first vectorization cycle...",
+          "Extracting walls from neural segmentation mask...",
+          "Vectorization finalized: 91 clean wall polylines created"
+        ]
+      }
+    },
+    {
+      "name": "calibrate_scale",
+      "status": "completed",
+      "started_at": "2026-01-23 18:21:28.835098",
+      "completed_at": "2026-01-23 18:21:28.851925",
+      "duration_seconds": 0.016827,
+      "logs": [],
+      "error": null,
+      "result": {
+        "action": "request_user_input",
+        "input_type": "scale",
+        "message": "Scale confidence low. Manually calibrate to ensure accuracy."
+      }
+    },
+    {
+      "name": "user_scale_input",
+      "status": "completed",
+      "started_at": "2026-01-23 18:53:02.804925",
+      "completed_at": "2026-01-23 18:53:02.805274",
+      "duration_seconds": 0.000349,
+      "logs": [],
+      "error": null,
+      "result": {
+        "scale_info": {
+          "method": "user_input",
+          "scale_factor": 9.560083681642123,
+          "unit": "feet",
+          "confidence": 1.0,
+          "reference_dimension": null,
+          "user_points": [
+            [
+              106.66667175292969,
+              188.0
+            ],
+            [
+              584.6666717529297,
+              186.0
+            ]
+          ],
+          "user_distance": 50.0
+        },
+        "logs": [
+          "Calculating scale from user input...",
+          "User calibration: 478.00px = 50.0 feet",
+          "Scale factor: 9.5601 px per feet"
+        ]
+      }
+    },
+    {
+      "name": "validate_and_repair",
+      "status": "failed",
+      "started_at": "2026-01-23 18:53:02.805391",
+      "completed_at": "2026-01-23 18:53:03.737837",
+      "duration_seconds": 0.932446,
+      "logs": [],
+      "error": "'dict' object has no attribute 'iteration' and no __dict__ for setting new attributes",
+      "result": null
+    },
+    {
+      "name": "build_dxf_export",
+      "status": "completed",
+      "started_at": "2026-01-23 18:53:03.770965",
+      "completed_at": "2026-01-23 18:53:04.104690",
+      "duration_seconds": 0.333725,
+      "logs": [
+        "[18:53:04] Creating DXF document...",
+        "[18:53:04] Scale: 1 drawing unit = 9.5601 pixels",
+        "[18:53:04] Created layer: A-WALL",
+        "[18:53:04] Created layer: A-DOOR",
+        "[18:53:04] Created layer: A-WINDOW",
+        "[18:53:04] Created layer: A-TEXT",
+        "[18:53:04] Created layer: A-DIM",
+        "[18:53:04] Created layer: A-STAIR",
+        "[18:53:04] Added 91 walls to DXF",
+        "[18:53:04] Added 4 doors to DXF",
+        "[18:53:04] Added 6 windows to DXF",
+        "[18:53:04] Added 0 text labels to DXF",
+        "[18:53:04] Added 0 dimensions to DXF",
+        "[18:53:04] Added 2 stairs to DXF",
+        "[18:53:04] Saved DXF to storage\\outputs\\18210df3-964c-4ffb-b48a-dc139fcde359\\output.dxf"
+      ],
+      "error": null,
+      "result": {
+        "output_path": "storage\\outputs\\18210df3-964c-4ffb-b48a-dc139fcde359\\output.dxf",
+        "entity_counts": {
+          "A-WALL": 91,
+          "A-DOOR": 8,
+          "A-WINDOW": 12,
+          "A-STAIR": 9
+        },
+        "logs": [
+          "Creating DXF document...",
+          "Scale: 1 drawing unit = 9.5601 pixels",
+          "Created layer: A-WALL",
+          "Created layer: A-DOOR",
+          "Created layer: A-WINDOW",
+          "Created layer: A-TEXT",
+          "Created layer: A-DIM",
+          "Created layer: A-STAIR",
+          "Added 91 walls to DXF",
+          "Added 4 doors to DXF",
+          "Added 6 windows to DXF",
+          "Added 0 text labels to DXF",
+          "Added 0 dimensions to DXF",
+          "Added 2 stairs to DXF",
+          "Saved DXF to storage\\outputs\\18210df3-964c-4ffb-b48a-dc139fcde359\\output.dxf"
+        ]
+      }
+    },
+    {
+      "name": "finalize_conversion",
+      "status": "completed",
+      "started_at": "2026-01-23 18:53:04.156172",
+      "completed_at": "2026-01-23 18:53:04.220286",
+      "duration_seconds": 0.064114,
+      "logs": [],
+      "error": null,
+      "result": {
+        "status": "completed",
+        "report": {
+          "job_id": "18210df3-964c-4ffb-b48a-dc139fcde359",
+          "success": true,
+          "walls_count": 0,
+          "doors_count": 0,
+          "windows_count": 0,
+          "texts_count": 0,
+          "dimensions_count": 0,
+          "scale_method": "user_input",
+          "scale_factor": 9.560083681642123,
+          "scale_unit": "feet",
+          "qa_iterations": 0,
+          "issues_found": 0,
+          "issues_fixed": 0,
+          "remaining_warnings": [],
+          "total_duration_seconds": 0.0,
+          "step_durations": {},
+          "needs_manual_review": false,
+          "manual_review_reasons": []
+        }
+      }
+    }
+  ],
+  "scale_info": null,
+  "qa_iterations": 0,
+  "qa_results": [],
+  "extraction_summary": null,
+  "conversion_report": null,
+  "error": null,
+  "needs_manual_review": false
+}

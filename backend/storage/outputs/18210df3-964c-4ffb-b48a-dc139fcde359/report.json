@@ -1,0 +1,20 @@
+{
+  "job_id": "18210df3-964c-4ffb-b48a-dc139fcde359",
+  "success": true,
+  "walls_count": 0,
+  "doors_count": 0,
+  "windows_count": 0,
+  "texts_count": 0,
+  "dimensions_count": 0,
+  "scale_method": "user_input",
+  "scale_factor": 9.560083681642123,
+  "scale_unit": "feet",
+  "qa_iterations": 0,
+  "issues_found": 0,
+  "issues_fixed": 0,
+  "remaining_warnings": [],
+  "total_duration_seconds": 0.0,
+  "step_durations": {},
+  "needs_manual_review": false,
+  "manual_review_reasons": []
+}

@@ -1,0 +1,704 @@
+{
+  "walls": [],
+  "doors": [
+    {
+      "id": "door_c466c43a",
+      "bbox": [
+        274.0,
+        1009.0,
+        308.0,
+        1045.0
+      ],
+      "swing": null,
+      "width": 34.0,
+      "confidence": 0.7,
+      "connected_wall_id": null,
+      "layer": "A-DOOR"
+    },
+    {
+      "id": "door_b74024b8",
+      "bbox": [
+        583.0,
+        941.0,
+        658.0,
+        1017.0
+      ],
+      "swing": null,
+      "width": 75.0,
+      "confidence": 0.7,
+      "connected_wall_id": null,
+      "layer": "A-DOOR"
+    },
+    {
+      "id": "door_f2a2900f",
+      "bbox": [
+        153.0,
+        847.0,
+        200.0,
+        884.0
+      ],
+      "swing": null,
+      "width": 37.0,
+      "confidence": 0.7,
+      "connected_wall_id": null,
+      "layer": "A-DOOR"
+    },
+    {
+      "id": "door_dc1b6784",
+      "bbox": [
+        636.0,
+        629.0,
+        675.0,
+        706.0
+      ],
+      "swing": null,
+      "width": 39.0,
+      "confidence": 0.7,
+      "connected_wall_id": null,
+      "layer": "A-DOOR"
+    },
+    {
+      "id": "door_f1ec63c9",
+      "bbox": [
+        846.0,
+        498.0,
+        896.0,
+        535.0
+      ],
+      "swing": null,
+      "width": 37.0,
+      "confidence": 0.7,
+      "connected_wall_id": null,
+      "layer": "A-DOOR"
+    },
+    {
+      "id": "door_7646631a",
+      "bbox": [
+        782.0,
+        498.0,
+        832.0,
+        535.0
+      ],
+      "swing": null,
+      "width": 37.0,
+      "confidence": 0.7,
+      "connected_wall_id": null,
+      "layer": "A-DOOR"
+    },
+    {
+      "id": "door_ce3dfc81",
+      "bbox": [
+        716.0,
+        498.0,
+        766.0,
+        535.0
+      ],
+      "swing": null,
+      "width": 37.0,
+      "confidence": 0.7,
+      "connected_wall_id": null,
+      "layer": "A-DOOR"
+    },
+    {
+      "id": "door_e4f1cf08",
+      "bbox": [
+        193.0,
+        489.0,
+        243.0,
+        521.0
+      ],
+      "swing": null,
+      "width": 32.0,
+      "confidence": 0.7,
+      "connected_wall_id": null,
+      "layer": "A-DOOR"
+    },
+    {
+      "id": "door_f7c0859d",
+      "bbox": [
+        910.0,
+        488.0,
+        960.0,
+        535.0
+      ],
+      "swing": null,
+      "width": 47.0,
+      "confidence": 0.7,
+      "connected_wall_id": null,
+      "layer": "A-DOOR"
+    },
+    {
+      "id": "door_428b156b",
+      "bbox": [
+        910.0,
+        401.0,
+        960.0,
+        449.0
+      ],
+      "swing": null,
+      "width": 48.0,
+      "confidence": 0.7,
+      "connected_wall_id": null,
+      "layer": "A-DOOR"
+    },
+    {
+      "id": "door_372bf461",
+      "bbox": [
+        846.0,
+        401.0,
+        896.0,
+        449.0
+      ],
+      "swing": null,
+      "width": 48.0,
+      "confidence": 0.7,
+      "connected_wall_id": null,
+      "layer": "A-DOOR"
+    },
+    {
+      "id": "door_453a8150",
+      "bbox": [
+        716.0,
+        401.0,
+        766.0,
+        449.0
+      ],
+      "swing": null,
+      "width": 48.0,
+      "confidence": 0.7,
+      "connected_wall_id": null,
+      "layer": "A-DOOR"
+    },
+    {
+      "id": "door_c6e6c78a",
+      "bbox": [
+        782.0,
+        388.0,
+        832.0,
+        438.0
+      ],
+      "swing": null,
+      "width": 50.0,
+      "confidence": 0.7,
+      "connected_wall_id": null,
+      "layer": "A-DOOR"
+    },
+    {
+      "id": "door_fa464a0f",
+      "bbox": [
+        849.0,
+        343.0,
+        882.0,
+        373.0
+      ],
+      "swing": null,
+      "width": 30.0,
+      "confidence": 0.7,
+      "connected_wall_id": null,
+      "layer": "A-DOOR"
+    },
+    {
+      "id": "door_d17b8d32",
+      "bbox": [
+        891.0,
+        341.0,
+        924.0,
+        373.0
+      ],
+      "swing": null,
+      "width": 32.0,
+      "confidence": 0.7,
+      "connected_wall_id": null,
+      "layer": "A-DOOR"
+    },
+    {
+      "id": "door_ae2986f3",
+      "bbox": [
+        697.0,
+        331.0,
+        773.0,
+        372.0
+      ],
+      "swing": null,
+      "width": 41.0,
+      "confidence": 0.7,
+      "connected_wall_id": null,
+      "layer": "A-DOOR"
+    },
+    {
+      "id": "door_c6dcd1ee",
+      "bbox": [
+        821.0,
+        299.0,
+        854.0,
+        339.0
+      ],
+      "swing": null,
+      "width": 33.0,
+      "confidence": 0.7,
+      "connected_wall_id": null,
+      "layer": "A-DOOR"
+    },
+    {
+      "id": "door_2832160b",
+      "bbox": [
+        778.0,
+        299.0,
+        821.0,
+        328.0
+      ],
+      "swing": null,
+      "width": 29.0,
+      "confidence": 0.7,
+      "connected_wall_id": null,
+      "layer": "A-DOOR"
+    },
+    {
+      "id": "door_45de16d7",
+      "bbox": [
+        152.0,
+        297.0,
+        178.0,
+        322.0
+      ],
+      "swing": null,
+      "width": 25.0,
+      "confidence": 0.7,
+      "connected_wall_id": null,
+      "layer": "A-DOOR"
+    },
+    {
+      "id": "door_4bef7640",
+      "bbox": [
+        636.0,
+        293.0,
+        676.0,
+        368.0
+      ],
+      "swing": null,
+      "width": 40.0,
+      "confidence": 0.7,
+      "connected_wall_id": null,
+      "layer": "A-DOOR"
+    },
+    {
+      "id": "door_c6dd1b40",
+      "bbox": [
+        919.0,
+        276.0,
+        959.0,
+        305.0
+      ],
+      "swing": null,
+      "width": 29.0,
+      "confidence": 0.7,
+      "connected_wall_id": null,
+      "layer": "A-DOOR"
+    },
+    {
+      "id": "door_de1efce7",
+      "bbox": [
+        883.0,
+        276.0,
+        948.0,
+        316.0
+      ],
+      "swing": null,
+      "width": 40.0,
+      "confidence": 0.7,
+      "connected_wall_id": null,
+      "layer": "A-DOOR"
+    },
+    {
+      "id": "door_9d3886d4",
+      "bbox": [
+        755.0,
+        243.0,
+        785.0,
+        270.0
+      ],
+      "swing": null,
+      "width": 27.0,
+      "confidence": 0.7,
+      "connected_wall_id": null,
+      "layer": "A-DOOR"
+    },
+    {
+      "id": "door_45cb39a6",
+      "bbox": [
+        891.0,
+        231.0,
+        924.0,
+        261.0
+      ],
+      "swing": null,
+      "width": 30.0,
+      "confidence": 0.7,
+      "connected_wall_id": null,
+      "layer": "A-DOOR"
+    },
+    {
+      "id": "door_622f8edb",
+      "bbox": [
+        709.0,
+        230.0,
+        754.0,
+        270.0
+      ],
+      "swing": null,
+      "width": 40.0,
+      "confidence": 0.7,
+      "connected_wall_id": null,
+      "layer": "A-DOOR"
+    },
+    {
+      "id": "door_bdcc90a3",
+      "bbox": [
+        948.0,
+        86.0,
+        988.0,
+        120.0
+      ],
+      "swing": null,
+      "width": 34.0,
+      "confidence": 0.7,
+      "connected_wall_id": null,
+      "layer": "A-DOOR"
+    }
+  ],
+  "windows": [
+    {
+      "id": "window_e82c752e",
+      "bbox": [
+        846.0,
+        1018.0,
+        985.0,
+        1020.0
+      ],
+      "width": 2.0,
+      "confidence": 0.65,
+      "connected_wall_id": null,
+      "layer": "A-WINDOW"
+    },
+    {
+      "id": "window_c6b918e1",
+      "bbox": [
+        687.0,
+        1017.0,
+        794.0,
+        1021.0
+      ],
+      "width": 4.0,
+      "confidence": 0.65,
+      "connected_wall_id": null,
+      "layer": "A-WINDOW"
+    },
+    {
+      "id": "window_f095b046",
+      "bbox": [
+        993.0,
+        958.0,
+        1004.0,
+        1012.0
+      ],
+      "width": 11.0,
+      "confidence": 0.65,
+      "connected_wall_id": null,
+      "layer": "A-WINDOW"
+    },
+    {
+      "id": "window_dd56c3f9",
+      "bbox": [
+        208.0,
+        916.0,
+        229.0,
+        924.0
+      ],
+      "width": 8.0,
+      "confidence": 0.65,
+      "connected_wall_id": null,
+      "layer": "A-WINDOW"
+    },
+    {
+      "id": "window_532db7c9",
+      "bbox": [
+        688.0,
+        903.0,
+        690.0,
+        1014.0
+      ],
+      "width": 2.0,
+      "confidence": 0.65,
+      "connected_wall_id": null,
+      "layer": "A-WINDOW"
+    },
+    {
+      "id": "window_be75eea8",
+      "bbox": [
+        184.0,
+        902.0,
+        208.0,
+        911.0
+      ],
+      "width": 9.0,
+      "confidence": 0.65,
+      "connected_wall_id": null,
+      "layer": "A-WINDOW"
+    },
+    {
+      "id": "window_97526255",
+      "bbox": [
+        300.0,
+        865.0,
+        304.0,
+        926.0
+      ],
+      "width": 4.0,
+      "confidence": 0.65,
+      "connected_wall_id": null,
+      "layer": "A-WINDOW"
+    },
+    {
+      "id": "window_07da6830",
+      "bbox": [
+        688.0,
+        713.0,
+        690.0,
+        857.0
+      ],
+      "width": 2.0,
+      "confidence": 0.65,
+      "connected_wall_id": null,
+      "layer": "A-WINDOW"
+    },
+    {
+      "id": "window_151ca2ca",
+      "bbox": [
+        636.0,
+        589.0,
+        642.0,
+        632.0
+      ],
+      "width": 6.0,
+      "confidence": 0.65,
+      "connected_wall_id": null,
+      "layer": "A-WINDOW"
+    },
+    {
+      "id": "window_685c2808",
+      "bbox": [
+        11.0,
+        567.0,
+        34.0,
+        576.0
+      ],
+      "width": 9.0,
+      "confidence": 0.65,
+      "connected_wall_id": null,
+      "layer": "A-WINDOW"
+    },
+    {
+      "id": "window_68ce35aa",
+      "bbox": [
+        215.0,
+        521.0,
+        223.0,
+        555.0
+      ],
+      "width": 8.0,
+      "confidence": 0.65,
+      "connected_wall_id": null,
+      "layer": "A-WINDOW"
+    },
+    {
+      "id": "window_fd1e9096",
+      "bbox": [
+        149.0,
+        454.0,
+        183.0,
+        462.0
+      ],
+      "width": 8.0,
+      "confidence": 0.65,
+      "connected_wall_id": null,
+      "layer": "A-WINDOW"
+    },
+    {
+      "id": "window_3541ebfe",
+      "bbox": [
+        789.0,
+        435.0,
+        831.0,
+        449.0
+      ],
+      "width": 14.0,
+      "confidence": 0.65,
+      "connected_wall_id": null,
+      "layer": "A-WINDOW"
+    },
+    {
+      "id": "window_df7f39de",
+      "bbox": [
+        636.0,
+        421.0,
+        643.0,
+        444.0
+      ],
+      "width": 7.0,
+      "confidence": 0.65,
+      "connected_wall_id": null,
+      "layer": "A-WINDOW"
+    },
+    {
+      "id": "window_2d710603",
+      "bbox": [
+        647.0,
+        393.0,
+        795.0,
+        395.0
+      ],
+      "width": 2.0,
+      "confidence": 0.65,
+      "connected_wall_id": null,
+      "layer": "A-WINDOW"
+    },
+    {
+      "id": "window_e5d34346",
+      "bbox": [
+        339.0,
+        382.0,
+        365.0,
+        391.0
+      ],
+      "width": 9.0,
+      "confidence": 0.65,
+      "connected_wall_id": null,
+      "layer": "A-WINDOW"
+    },
+    {
+      "id": "window_cfb66950",
+      "bbox": [
+        800.0,
+        278.0,
+        824.0,
+        286.0
+      ],
+      "width": 8.0,
+      "confidence": 0.65,
+      "connected_wall_id": null,
+      "layer": "A-WINDOW"
+    },
+    {
+      "id": "window_00848771",
+      "bbox": [
+        637.0,
+        266.0,
+        645.0,
+        294.0
+      ],
+      "width": 8.0,
+      "confidence": 0.65,
+      "connected_wall_id": null,
+      "layer": "A-WINDOW"
+    },
+    {
+      "id": "window_8b093ba1",
+      "bbox": [
+        636.0,
+        246.0,
+        643.0,
+        268.0
+      ],
+      "width": 7.0,
+      "confidence": 0.65,
+      "connected_wall_id": null,
+      "layer": "A-WINDOW"
+    },
+    {
+      "id": "window_014a01a1",
+      "bbox": [
+        976.0,
+        109.0,
+        983.0,
+        146.0
+      ],
+      "width": 7.0,
+      "confidence": 0.65,
+      "connected_wall_id": null,
+      "layer": "A-WINDOW"
+    },
+    {
+      "id": "window_cef57114",
+      "bbox": [
+        917.0,
+        92.0,
+        948.0,
+        99.0
+      ],
+      "width": 7.0,
+      "confidence": 0.65,
+      "connected_wall_id": null,
+      "layer": "A-WINDOW"
+    },
+    {
+      "id": "window_efd79253",
+      "bbox": [
+        996.0,
+        90.0,
+        1040.0,
+        97.0
+      ],
+      "width": 7.0,
+      "confidence": 0.65,
+      "connected_wall_id": null,
+      "layer": "A-WINDOW"
+    },
+    {
+      "id": "window_d41a831c",
+      "bbox": [
+        974.0,
+        45.0,
+        982.0,
+        85.0
+      ],
+      "width": 8.0,
+      "confidence": 0.65,
+      "connected_wall_id": null,
+      "layer": "A-WINDOW"
+    }
+  ],
+  "texts": [],
+  "dimensions": [],
+  "stairs": [
+    {
+      "id": "stair_6032009b",
+      "bbox": [
+        304.0,
+        556.0,
+        361.0,
+        593.0
+      ],
+      "direction": null,
+      "step_count": 4,
+      "confidence": 0.5,
+      "layer": "A-STAIR"
+    },
+    {
+      "id": "stair_311790fe",
+      "bbox": [
+        476.0,
+        1063.0,
+        632.0,
+        1113.0
+      ],
+      "direction": null,
+      "step_count": 5,
+      "confidence": 0.5,
+      "layer": "A-STAIR"
+    }
+  ],
+  "image_width": 1080,
+  "image_height": 1120,
+  "extraction_method": "segmentation_v2",
+  "overall_confidence": 0.676530612244898
+}
